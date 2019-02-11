@@ -80,9 +80,12 @@
 * [Спасёнов Иван](https://github.com/slevinsps)
 * [Баженов Александр](https://github.com/ByLf)
 
-[Состав команды на сайте технопарка](https://park.mail.ru/blog/topic/view/12016/)
+[Состав команды на сайте технопарка](https://park.mail.ru/blog/topic/view/12254/)
 
-## Репозиторий команды
-* [escapade](https://github.com/slevinsps/escapade)
+## Репозиторий
+* [основной код проекта](https://github.com/slevinsps/escapade)
+* [система тестирования](https://github.com/slevinsps/escapade/tree/develop/g_tests)
+* [uml-диаграмма проекта](https://github.com/slevinsps/escapade/blob/develop/uml_diagramm.graphml)
+
 
 [Дополнительные материалы](https://github.com/leshiy1295/technopark_c_c_plus_plus)
