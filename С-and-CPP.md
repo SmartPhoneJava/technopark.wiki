@@ -6,7 +6,7 @@
 ## Задание 2
 
 * [Пул реквест](https://github.com/SmartPhoneJava/technopark/pull/2)
-* [Исходный код](https://github.com/SmartPhoneJava/technopark/tree/part1/deep_c/2)
+* [Исходный код](https://github.com/SmartPhoneJava/technopark/tree/part2/deep_c/1)
 
 ## Проект
 
