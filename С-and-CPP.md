@@ -69,9 +69,20 @@
 * [Пул реквест](https://github.com/SmartPhoneJava/technopark/pull/2)
 * [Исходный код](https://github.com/SmartPhoneJava/technopark/tree/part2/deep_c/1)
 
-## Проект
+# Проект
 
-* Cостав
-* [Описание](https://park.mail.ru/blog/topic/view/10990/)
+## Escapade
+
+2d сражение нескольких танков, управление которыми происходит с помощью модулей, написанных игроками.
+
+### Cостав
+* [Доктор Артём](github.com/SmartPhoneJava)
+* [Спасёнов Иван](github.com/slevinsps)
+* [Баженов Александр](github.com/ByLf)
+
+[Состав команды на сайте технопарка](https://park.mail.ru/blog/topic/view/12016/)
+
+## Репозиторий команды
+* [escapade](https://github.com/slevinsps/escapade)
 
 [Дополнительные материалы](https://github.com/leshiy1295/technopark_c_c_plus_plus)
