@@ -54,8 +54,8 @@
 
 ### Требования
 
-Time limit:	14 s
-Memory limit:	64 M
+* Time limit:	14 s
+* Memory limit:	64 M
 
 ### Примеры
 
