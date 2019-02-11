@@ -76,9 +76,9 @@
 2d сражение нескольких танков, управление которыми происходит с помощью модулей, написанных игроками.
 
 ### Cостав
-* [Доктор Артём](github.com/SmartPhoneJava)
-* [Спасёнов Иван](github.com/slevinsps)
-* [Баженов Александр](github.com/ByLf)
+* [Доктор Артём](https://github.com/SmartPhoneJava)
+* [Спасёнов Иван](https://github.com/slevinsps)
+* [Баженов Александр](https://github.com/ByLf)
 
 [Состав команды на сайте технопарка](https://park.mail.ru/blog/topic/view/12016/)
 
