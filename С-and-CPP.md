@@ -84,8 +84,8 @@
 
 ## Репозиторий
 * [основной код проекта](https://github.com/slevinsps/escapade)
-* [система тестирования](https://github.com/slevinsps/escapade/tree/develop/g_tests)
-* [uml-диаграмма проекта](https://github.com/slevinsps/escapade/blob/develop/uml_diagramm.graphml)
+* [система тестирования](https://github.com/slevinsps/escapade/tree/master/g_tests)
+* [uml-диаграмма проекта](https://github.com/slevinsps/escapade/blob/master/uml_diagramm.jpg)
 
 
 [Дополнительные материалы](https://github.com/leshiy1295/technopark_c_c_plus_plus)
